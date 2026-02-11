@@ -1,4 +1,9 @@
-## Hi there 👋
+## Making The Things That Do The Things
+
+More premium tier amount of words [here](https://bytes-and-bolts.info)
+
+### Ever Growing Tech Stack
+[![Ever Growing Tech Stack](https://skillicons.dev/icons?i=go,docker,kubernetes,java,cpp,react,git,bash,postgres,mongodb,mysql,python,perl,php,js,html,css,nodejs)](https://skillicons.dev)
 
 <!--
 **mattdelashaw/mattdelashaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
